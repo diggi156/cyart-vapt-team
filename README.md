@@ -8,16 +8,6 @@ Each week focuses on different aspects of cybersecurity, including theoretical l
 
 ---
 
-📂 Repository Structure
-
-- week-2/ → Intermediate concepts and practice
-- week-3/ → Advanced exploitation, web testing, and reporting
-- week-4/ → (Upcoming work)
-- week-5/ → (Upcoming work)
-- week-6/ → (Upcoming work)
-
----
-
 🧭 Methodology Followed
 
 The work is aligned with standard VAPT methodologies:
